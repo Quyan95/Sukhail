@@ -1,0 +1,182 @@
+@media screen and (max-width: 1320px) {
+    .container {
+        padding: 0 50px;
+    }
+
+    /* Navigation */
+    .header__menu,
+    .header__contacts {
+        display: none;
+    }
+
+    /* Main */
+    .hero__text h1 {
+        font-size: 48px;
+        text-align: center;
+    }
+
+    .hero__text p {
+        text-align: center;
+    }
+
+    .hero__items {
+        grid-template-areas:
+            "text"
+            "buttons"
+            "img"
+            "cards";
+        grid-template-columns: 1fr;
+    }
+
+    .hero_buttons,
+    .hero__cards {
+        justify-content: center;
+        margin: 0 auto;
+    }
+
+    .hero__cards {
+        max-width: 100%;
+    }
+
+    .hero__img {
+        justify-content: center;
+        margin-bottom: -40px;
+    }
+
+    /* Infoblock */
+    .infoblock__items-description {
+        padding: 20px;
+    }
+
+    .infoblock__title-text h2 {
+        font-size: 32px;
+    }
+
+    .infoblock__brands {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    .infoblock__items-description,
+    .infoblock__items-img {
+        flex: 1 1 100%;
+    }
+
+    .infoblock__items {
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 0 32px;
+    }
+
+    /* Main */
+    .hero {
+        background-size: cover;
+    }
+
+    .hero__cards {
+        grid-template-areas:
+            "doctor doctor"
+            "lider surgeries";
+        margin-bottom: 40px;
+    }
+
+    .doctor {
+        margin-bottom: 0;
+    }
+}
+
+@media screen and (max-width: 700px) {
+
+    /* Main */
+    .hero__text h1 {
+        font-size: 34px;
+    }
+
+    .btn-doc {
+        display: none;
+    }
+
+    .doctor {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .hero__cards-text {
+        width: 100%;
+    }
+
+    .hero__cards-text {
+        text-align: center;
+    }
+
+    .hero__cards {
+        grid-template-areas:
+            "doctor"
+            "lider"
+            "surgeries";
+        grid-template-columns: 1fr;
+    }
+
+    .doctor img:first-child {
+        height: 72px;
+        width: auto;
+    }
+
+    .doctor img:not(:first-child) {
+        display: none;
+    }
+
+    .lider,
+    .surgeries {
+        width: 100%;
+    }
+
+    .hero__img {
+        width: auto;
+        height: auto;
+    }
+
+    .hero__img img {
+        max-width: 100%;
+        min-height: auto;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    /* Main */
+    .hero__text h1 {
+        font-size: 30px;
+    }
+
+    .hero__text p {
+        font-size: 18px;
+    }
+
+    /* Infoblock */
+    .infoblock__title-text h2 {
+        font-size: 26px;
+    }
+}
+
+@media screen and (max-width: 410px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    /* Main */
+    .hero__text h1 {
+        font-size: 26px;
+    }
+
+    .hero__text p {
+        font-size: 18px;
+    }
+}
